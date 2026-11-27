@@ -1,0 +1,20 @@
+Antagonist fill. kP/N=0.05, kN/N in {0.03, 0.08}.
+WA-IGWO target n=30. Strength is one seed set, 30 finals at MC 10000.
+kN/N=0.05 is the main table and is not repeated here.
+
+Synthetic_DW
+  kN/N=0.03  WA n=30   38.358 ± 0.157    Strength n=30   35.537 ± 0.116 
+  kN/N=0.08  WA n=30   24.867 ± 0.153    Strength n=30   21.838 ± 0.053 
+
+FAO_Top4
+  kN/N=0.03  WA n=30   33.389 ± 0.074    Strength n=30   30.009 ± 0.064 
+  kN/N=0.08  WA n=30   12.533 ± 0.130    Strength n=30   11.684 ± 0.006 
+
+Bitcoin_OTC_T3
+  kN/N=0.03  WA n=30   94.734 ± 0.214    Strength n=30   89.018 ± 0.090 
+  kN/N=0.08  WA n=30   61.452 ± 0.257    Strength n=30   52.810 ± 0.036 
+
+Email_EU_T3
+  kN/N=0.03  WA n=30  231.859 ± 2.374    Strength n=30  197.228 ± 0.148 
+  kN/N=0.08  WA n=30  123.697 ± 0.792    Strength n=30  103.244 ± 0.076 
+

@@ -1,0 +1,12 @@
+Layer weights. sqrt(S_l) column is the main-table WA-IGWO.
+uniform is a new 30-run search. Edge-count mixing is not run.
+Antagonist is frozen at the main-table out-strength set.
+
+Synthetic_DW
+  sqrt(S_l) n=30   30.649 ± 0.176 
+  uniform   n=30   28.368 ± 0.173 
+
+FAO_Top4
+  sqrt(S_l) n=30   15.118 ± 0.016 
+  uniform   n=30   15.159 ± 0.024 
+

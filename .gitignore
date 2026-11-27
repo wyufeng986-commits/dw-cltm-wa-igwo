@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.mexw64
+*.mexa64
+*.mexmaci64
+matlab/experiment_results/
+matlab/experiment_results_v2/
+data/raw/
+*.log

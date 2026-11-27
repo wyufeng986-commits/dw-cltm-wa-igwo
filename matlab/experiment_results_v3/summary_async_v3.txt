@@ -1,0 +1,43 @@
+Asynchronous re-evaluation of v3 main seeds
+Same seeds as main/. Only the update order changes. finalMC=10000 runs=30
+
+Synthetic_DW
+  WA-IGWO    n=30  sync  30.649 ± 0.176   async  30.507 ± 0.171   drop  0.46%
+  GWO        n=30  sync  28.729 ± 0.839   async  28.534 ± 0.854   drop  0.68%
+  PSO        n=30  sync  28.408 ± 0.860   async  28.152 ± 0.918   drop  0.90%
+  GA         n=30  sync  30.045 ± 0.494   async  29.842 ± 0.488   drop  0.68%
+  Strength   n=30  sync  27.650 ± 0.083   async  27.757 ± 0.080   drop -0.39%
+  PageRank   n=30  sync  19.781 ± 0.051   async  19.657 ± 0.050   drop  0.63%
+  Degree     n=30  sync  22.263 ± 0.049   async  22.013 ± 0.069   drop  1.12%
+  Random     n=30  sync  23.732 ± 0.699   async  23.417 ± 0.696   drop  1.33%
+
+FAO_Top4
+  WA-IGWO    n=30  sync  15.118 ± 0.016   async  12.959 ± 0.142   drop 14.28%
+  GWO        n=30  sync  13.339 ± 0.378   async  12.651 ± 0.476   drop  5.15%
+  PSO        n=30  sync  13.037 ± 0.460   async  12.404 ± 0.480   drop  4.85%
+  GA         n=30  sync  13.960 ± 0.395   async  13.074 ± 0.550   drop  6.35%
+  Strength   n=30  sync  13.450 ± 0.012   async  12.415 ± 0.011   drop  7.69%
+  PageRank   n=30  sync  11.000 ± 0.000   async  11.000 ± 0.000   drop  0.00%
+  Degree     n=30  sync  13.569 ± 0.012   async  12.137 ± 0.011   drop 10.55%
+  Random     n=30  sync  11.372 ± 0.130   async  11.166 ± 0.103   drop  1.82%
+
+Bitcoin_OTC_T3
+  WA-IGWO    n=30  sync  72.710 ± 0.294   async  69.573 ± 0.441   drop  4.31%
+  GWO        n=30  sync  56.343 ± 1.229   async  54.679 ± 1.193   drop  2.95%
+  PSO        n=30  sync  59.860 ± 1.725   async  57.689 ± 1.713   drop  3.63%
+  GA         n=30  sync  66.602 ± 1.174   async  64.564 ± 1.209   drop  3.06%
+  Strength   n=30  sync  64.565 ± 0.061   async  62.313 ± 0.045   drop  3.49%
+  PageRank   n=30  sync  43.633 ± 0.032   async  42.633 ± 0.033   drop  2.29%
+  Degree     n=30  sync  52.240 ± 0.043   async  50.259 ± 0.041   drop  3.79%
+  Random     n=30  sync  45.270 ± 0.902   async  44.197 ± 0.841   drop  2.37%
+
+Email_EU_T3
+  WA-IGWO    n=30  sync 153.312 ± 1.131   async 147.580 ± 1.381   drop  3.74%
+  GWO        n=30  sync 106.377 ± 4.885   async 101.667 ± 4.700   drop  4.43%
+  PSO        n=30  sync 105.937 ± 6.098   async 101.315 ± 6.232   drop  4.36%
+  GA         n=30  sync 132.956 ± 3.516   async 128.826 ± 3.519   drop  3.11%
+  Strength   n=30  sync 122.998 ± 0.105   async 116.262 ± 0.074   drop  5.48%
+  PageRank   n=30  sync  75.203 ± 0.052   async  71.698 ± 0.043   drop  4.66%
+  Degree     n=30  sync 103.616 ± 0.077   async  96.904 ± 0.076   drop  6.48%
+  Random     n=30  sync  68.749 ± 1.293   async  66.140 ± 1.486   drop  3.79%
+

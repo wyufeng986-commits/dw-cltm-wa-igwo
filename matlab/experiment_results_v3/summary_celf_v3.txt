@@ -1,0 +1,24 @@
+CELF protocol v3
+searchMC=1000 finalMC=10000 runs=30
+WA-IGWO and Strength means are the finished v3 main table.
+
+Synthetic_DW
+  CELF     n=30   28.519 ± 0.522   mean n_eval 216.6
+  WA-IGWO  n=30   30.649 ± 0.176 
+  Strength n=30   27.650 ± 0.083 
+
+FAO_Top4
+  CELF     n=30   11.824 ± 0.283   mean n_eval 231.8
+  WA-IGWO  n=30   15.118 ± 0.016 
+  Strength n=30   13.450 ± 0.012 
+
+Bitcoin_OTC_T3
+  CELF     n=30   69.088 ± 0.609   mean n_eval 766.5
+  WA-IGWO  n=30   72.710 ± 0.294 
+  Strength n=30   64.565 ± 0.061 
+
+Email_EU_T3
+  CELF     n=30  133.064 ± 1.625   mean n_eval 1076.4
+  WA-IGWO  n=30  153.312 ± 1.131 
+  Strength n=30  122.998 ± 0.105 
+

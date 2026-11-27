@@ -1,0 +1,9 @@
+WA-IGWO elite_cross coefficients (protocol v3)
+p_set = 0.75
+temp0 = 1.2
+p_align = 0.2
+p_wip = 0.15
+tau = 0.85
+
+Also baked into WA_IGWO merge_coeff defaults:
+p_set=0.75 temp0=1.2 p_align=0.20 p_wip=0.15 tau=0.85

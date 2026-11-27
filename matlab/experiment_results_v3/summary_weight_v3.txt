@@ -1,0 +1,48 @@
+Weight ablation protocol v3
+Train on weighted or binary, score on both worlds.
+pop=50 iter=150 searchMC=1000 finalMC=10000 runs=30
+
+Synthetic_DW
+  WA-IGWO    train=weighted  n=30  evalW  30.649 ± 0.176   evalB  19.479 ± 2.080 
+  WA-IGWO    train=binary    n=30  evalW  23.915 ± 0.677   evalB  30.271 ± 0.154 
+    drop of binary-trained seeds on the weighted world: 21.97%
+  Strength   train=weighted  n=30  evalW  27.650 ± 0.083   evalB  20.086 ± 0.062 
+  Strength   train=binary    n=30  evalW  19.283 ± 0.056   evalB  28.084 ± 0.067 
+    drop of binary-trained seeds on the weighted world: 30.26%
+  Degree     train=weighted  n=30  evalW  22.263 ± 0.049   evalB  19.939 ± 0.050 
+  Degree     train=binary    n=30  evalW  15.137 ± 0.050   evalB  22.508 ± 0.053 
+    drop of binary-trained seeds on the weighted world: 32.01%
+
+FAO_Top4
+  WA-IGWO    train=weighted  n=30  evalW  15.118 ± 0.016   evalB   9.774 ± 0.429 
+  WA-IGWO    train=binary    n=30  evalW  10.068 ± 0.127   evalB  15.746 ± 0.026 
+    drop of binary-trained seeds on the weighted world: 33.40%
+  Strength   train=weighted  n=30  evalW  13.450 ± 0.012   evalB   9.571 ± 0.006 
+  Strength   train=binary    n=30  evalW   9.865 ± 0.007   evalB  14.030 ± 0.014 
+    drop of binary-trained seeds on the weighted world: 26.65%
+  Degree     train=weighted  n=30  evalW  13.569 ± 0.012   evalB   9.743 ± 0.007 
+  Degree     train=binary    n=30  evalW   9.893 ± 0.007   evalB  14.362 ± 0.016 
+    drop of binary-trained seeds on the weighted world: 27.09%
+
+Bitcoin_OTC_T3
+  WA-IGWO    train=weighted  n=30  evalW  72.710 ± 0.294   evalB  61.361 ± 0.473 
+  WA-IGWO    train=binary    n=30  evalW  63.419 ± 0.528   evalB  69.124 ± 0.273 
+    drop of binary-trained seeds on the weighted world: 12.78%
+  Strength   train=weighted  n=30  evalW  64.565 ± 0.061   evalB  56.762 ± 0.054 
+  Strength   train=binary    n=30  evalW  60.734 ± 0.060   evalB  61.824 ± 0.058 
+    drop of binary-trained seeds on the weighted world: 5.93%
+  Degree     train=weighted  n=30  evalW  52.240 ± 0.043   evalB  47.052 ± 0.045 
+  Degree     train=binary    n=30  evalW  51.029 ± 0.043   evalB  50.099 ± 0.050 
+    drop of binary-trained seeds on the weighted world: 2.32%
+
+Email_EU_T3
+  WA-IGWO    train=weighted  n=30  evalW 153.312 ± 1.131   evalB 126.323 ± 4.732 
+  WA-IGWO    train=binary    n=30  evalW 120.189 ± 4.488   evalB 154.162 ± 1.310 
+    drop of binary-trained seeds on the weighted world: 21.60%
+  Strength   train=weighted  n=30  evalW 122.998 ± 0.105   evalB  92.125 ± 0.083 
+  Strength   train=binary    n=30  evalW  93.329 ± 0.076   evalB 120.954 ± 0.108 
+    drop of binary-trained seeds on the weighted world: 24.12%
+  Degree     train=weighted  n=30  evalW 103.616 ± 0.077   evalB  83.442 ± 0.076 
+  Degree     train=binary    n=30  evalW  91.048 ± 0.073   evalB 103.992 ± 0.090 
+    drop of binary-trained seeds on the weighted world: 12.13%
+

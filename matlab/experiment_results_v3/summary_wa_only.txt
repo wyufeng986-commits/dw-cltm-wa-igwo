@@ -1,0 +1,23 @@
+WA-IGWO elite_cross protocol v3
+pop=50 iter=150 searchMC=1000 finalMC=10000 runs=30
+coeff: p_set=0.75 temp0=1.2 p_align=0.20 p_wip=0.15 tau=0.85
+
+=== main (sigma+)
+FAO_Top4          15.1182 ± 0.0164  n=30  vs oldWA +1.0682  vs pubGA +1.9382  vs Strength +1.6882  liftVsStr 12.57%
+Email_EU_T3       153.3117 ± 1.1307  n=30  vs oldWA +30.6117  vs pubGA +48.7417  vs Strength +30.2717  liftVsStr 24.60%
+Bitcoin_OTC_T3    72.7098 ± 0.2943  n=30  vs oldWA +6.5698  vs pubGA +13.1798  vs Strength +8.2098  liftVsStr 12.73%
+Synthetic_DW      30.6491 ± 0.1756  n=30  vs oldWA +2.0291  vs pubGA +0.5991  vs Strength +3.0991  liftVsStr 11.25%
+
+=== weight_ablation (eval on weighted world)
+FAO_Top4         train=weighted  eval_W 15.1182 ± 0.0164  n=30
+FAO_Top4         train=binary    eval_W 10.0682 ± 0.1269  n=30
+  drop binary->weighted vs weighted-train: 33.40%
+Email_EU_T3      train=weighted  eval_W 153.3117 ± 1.1307  n=30
+Email_EU_T3      train=binary    eval_W 120.1892 ± 4.4883  n=30
+  drop binary->weighted vs weighted-train: 21.60%
+Bitcoin_OTC_T3   train=weighted  eval_W 72.7098 ± 0.2943  n=30
+Bitcoin_OTC_T3   train=binary    eval_W 63.4194 ± 0.5281  n=30
+  drop binary->weighted vs weighted-train: 12.78%
+Synthetic_DW     train=weighted  eval_W 30.6491 ± 0.1756  n=30
+Synthetic_DW     train=binary    eval_W 23.9148 ± 0.6767  n=30
+  drop binary->weighted vs weighted-train: 21.97%

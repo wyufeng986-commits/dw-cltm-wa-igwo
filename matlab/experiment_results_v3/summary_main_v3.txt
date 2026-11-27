@@ -1,0 +1,18 @@
+Main comparison under protocol v3 (mean ± std of sigma+, 30 runs)
+pop=50 iter=150 searchMC=1000 finalMC=10000  k=0.05N
+
+Method        Synthetic_DW            FAO_Top4                Bitcoin_OTC_T3          Email_EU_T3           
+WA-IGWO       30.649 ± 0.176         15.118 ± 0.016         72.710 ± 0.294         153.312 ± 1.131       
+Strength      27.650 ± 0.083         13.450 ± 0.012         64.565 ± 0.061         122.998 ± 0.105       
+PageRank      19.781 ± 0.051         11.000 ± 0.000         43.633 ± 0.032         75.203 ± 0.052       
+Degree        22.263 ± 0.049         13.569 ± 0.012         52.240 ± 0.043         103.616 ± 0.077       
+Random        23.732 ± 0.699         11.372 ± 0.130         45.270 ± 0.902         68.749 ± 1.293       
+GWO           28.729 ± 0.839         13.339 ± 0.378         56.343 ± 1.229         106.377 ± 4.885       
+PSO           28.408 ± 0.860         13.037 ± 0.460         59.860 ± 1.725         105.937 ± 6.098       
+GA            30.045 ± 0.494         13.960 ± 0.395         66.602 ± 1.174         132.956 ± 3.516       
+
+Best method per network:
+  Synthetic_DW: WA-IGWO  30.6491
+  FAO_Top4: WA-IGWO  15.1182
+  Bitcoin_OTC_T3: WA-IGWO  72.7098
+  Email_EU_T3: WA-IGWO  153.3117
